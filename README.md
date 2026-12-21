@@ -1,18 +1,18 @@
 # Canopy Customizer – 3D Product Configurator
 
-A web-based 3D Canopy Customizer built with React, TypeScript, and Three.js. It allows users to customize a 10×10 canopy by adding artwork, editing text, changing panel colors, and viewing the final design in both 2D and 3D.
+A web-based 3D Canopy Customizer built using React, TypeScript, and Three.js. It allows users to customize a 10×10 canopy by adding artwork, editing text, changing panel colors, and viewing the final design in both 2D and 3D.
 
-# Features
+## Features
 
-- 3D Preview: Interactive 3D visualization of the canopy.
-- 2D Editor: View and customize individual canopy panels.
-- Logo & Artwork: Upload, position, resize, rotate, and remove artwork.
-- Text Customization: Add and edit text on the design.
-- Color Customization: Change colors of individual canopy sections.
-- Live Pricing: View the updated price based on selected options.
-- PDF Export: Download the final configuration with 2D and 3D previews.
+- **3D Preview:** Interactive 3D visualization of the canopy.
+- **2D Editor:** Customize individual canopy panels.
+- **Logo & Artwork:** Upload, position, resize, rotate, and remove artwork.
+- **Text Customization:** Add and edit text on the design.
+- **Color Customization:** Change colors of individual canopy sections.
+- **Live Pricing:** View updated pricing based on selected options.
+- **PDF Export:** Download the final configuration with 2D and 3D previews.
 
-# Technologies Used
+## Technologies Used
 
 - React.js
 - TypeScript
@@ -26,29 +26,29 @@ A web-based 3D Canopy Customizer built with React, TypeScript, and Three.js. It 
 - jsPDF
 - html2canvas
 
-# Getting Started
+## Getting Started
 
 Follow these steps to run the project locally.
 
-# 1. Clone the Repository
+### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/canopy-customizer.git
+git clone https://github.com/malakar-rishabh/canopy-customizer.git
 ```
 
-# 2. Navigate to the Project Folder
+### 2. Navigate to the Project Folder
 
 ```bash
 cd canopy-customizer
 ```
 
-# 3. Install Dependencies
+### 3. Install Dependencies
 
 ```bash
 npm install
 ```
 
-# 4. Start the Development Server
+### 4. Start the Development Server
 
 ```bash
 npm run dev
@@ -60,21 +60,21 @@ Open the local URL displayed in your terminal, usually:
 http://localhost:5173
 ```
 
-# Build for Production
+## Build for Production
 
-To create a production build, run:
+Create a production build:
 
 ```bash
 npm run build
 ```
 
-To preview the production build:
+Preview the production build:
 
 ```bash
 npm run preview
 ```
 
-# Project Structure
+## Project Structure
 
 ```text
 src/
@@ -89,12 +89,8 @@ src/
 └── main.tsx
 ```
 
-# Notes
+## Notes
 
 - Node.js and npm are required.
 - Run `npm install` before starting the application.
-- The project uses Vite for local development.
-
----
-
-Developed as a Three.js / Product Configurator technical assessment.
+- Vite is used for local development.
