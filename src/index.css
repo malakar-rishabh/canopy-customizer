@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: #17191c;
+  background: #fff;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+
+.main-layout {
+  display: grid;
+  grid-template-columns: 355px minmax(0, 1fr) 350px;
+  width: 100%;
+  min-height: calc(100vh - 80px);
+}
+
+.main-layout.without-right-panel {
+  grid-template-columns: 355px minmax(0, 1fr);
+}
+
+.center-panel {
+  min-width: 0;
+  width: 100%;
+}
